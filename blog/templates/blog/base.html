@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personel Blog</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <nav>
+        <h1>Ayiko Gift Clliford</h1>
+        <a href="/">Home</a> | <a href="/show_all">All Posts</a> | <a href="/about">About</a>
+    </nav>
+    {% block content %}{% endblock %}
+</body>
+</html>
